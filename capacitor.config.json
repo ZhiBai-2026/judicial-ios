@@ -1,0 +1,13 @@
+{
+  "appId": "com.judicial.office",
+  "appName": "综合司法办公系统",
+  "webDir": "www",
+  "server": {
+    "url": "https://37phe6mnc9nqvem673c.traesite.cn/app/app_17ft0fr75v9/",
+    "cleartext": false,
+    "androidScheme": "https"
+  },
+  "ios": {
+    "contentInset": "always"
+  }
+}
